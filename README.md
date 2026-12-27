@@ -1,0 +1,22 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="Backdor icon"></p>
+<h1 align="center">Backdor</h1>
+<p align="center">An API client for the desktop and the command line.</p>
+
+<p align="center"><img src="assets/screen-1.png" width="820" alt="A collection served as MCP tools"></p>
+
+> A developer tool for sending HTTP requests. Despite the name, it has nothing to do with remote access or malware.
+
+## Features
+
+- Collections stored as plain text files that work well with git
+- JSON, form, multipart, binary and GraphQL requests
+- Any collection can be served as MCP tools
+- Everything stays on your machine
+
+## Stack
+
+Rust, Tauri, React.
+
+## Source
+
+The code is in a private repository.
